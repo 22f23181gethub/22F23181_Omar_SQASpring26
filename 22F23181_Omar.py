@@ -1,15 +1,5 @@
-# Student Name: Omar Saif Alrahbi
-# Student ID: 22F23181
-# Module: Software Quality Assurance
-# Project: Tourist Flow and Demand Monitoring System
-
 def classify_tourist_demand(season, tourist_count):
-    """
-    This function classifies tourist demand based on season and tourist count.
-    It uses match-case as a switch statement and if-else conditions.
-    """
-
-    season = season.lower()
+   season = season.lower()
 
     match season:
         case "peak":
